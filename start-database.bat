@@ -1,0 +1,6 @@
+@echo off
+echo Starting DSA Interview Questions Database...
+echo Installing dependencies...
+npm install
+echo Starting JSON Server on http://localhost:3001
+npm start

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Interview Questions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="enhanced-style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DSA Interview Questions</h1>
+        
+        <div class="controls">
+            <div class="language-selector">
+                <label for="language">Language:</label>
+                <select id="language">
+                    <option value="python">Python</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="java">Java</option>
+                    <option value="cpp">C++</option>
+                </select>
+            </div>
+            <div class="filter-section">
+                <select id="difficulty-filter" onchange="applyFilters()">
+                    <option value="all">All Difficulties</option>
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+                <select id="topic-filter" onchange="applyFilters()">
+                    <option value="all">All Topics</option>
+                    <option value="arrays">Arrays</option>
+                    <option value="strings">Strings</option>
+                    <option value="linkedLists">Linked Lists</option>
+                    <option value="trees">Trees</option>
+                    <option value="graphs">Graphs</option>
+                    <option value="dp">Dynamic Programming</option>
+                </select>
+            </div>
+            <div class="timer">
+                <span>Time: </span><span id="timer">00:00</span>
+            </div>
+            <div class="stats">
+                <span>Questions: </span><span id="question-count">0/1000+</span>
+                <span> | Accuracy: </span><span id="accuracy">0%</span>
+            </div>
+        </div>
+        
+        <div id="question-container">
+            <div class="question-card">
+                <div class="question-meta">
+                    <span class="difficulty" id="question-difficulty">Easy</span>
+                    <span class="topic" id="question-topic">Arrays</span>
+                </div>
+                <h2 id="question-title">Loading Question...</h2>
+                <p id="question-text"></p>
+                <div id="question-examples"></div>
+            </div>
+            
+            <div class="answer-section">
+                <textarea id="user-answer" placeholder="Enter your answer here..."></textarea>
+                <button id="submit-btn">Submit Answer</button>
+            </div>
+            
+            <div id="result-section" class="hidden">
+                <div id="result-status"></div>
+                <div id="explanation"></div>
+                <div class="navigation-buttons">
+                    <button onclick="previousQuestion()">Previous</button>
+                    <button id="next-btn">Next Question</button>
+                    <button onclick="randomQuestion()">Random</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

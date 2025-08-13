@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Question Manager</h1>
+        
+        <form id="question-form">
+            <input type="text" id="title" placeholder="Question Title" required>
+            <select id="difficulty">
+                <option value="Easy">Easy</option>
+                <option value="Medium">Medium</option>
+                <option value="Hard">Hard</option>
+            </select>
+            <textarea id="text" placeholder="Question Description" required></textarea>
+            <textarea id="examples" placeholder="Examples"></textarea>
+            <input type="text" id="correctAnswer" placeholder="Main Concept (e.g., hash map)" required>
+            <input type="text" id="keywords" placeholder="Keywords (comma-separated)" required>
+            <textarea id="explanation" placeholder="Explanation" required></textarea>
+            
+            <h3>Code Solutions:</h3>
+            <textarea id="python" placeholder="Python solution"></textarea>
+            <textarea id="javascript" placeholder="JavaScript solution"></textarea>
+            <textarea id="java" placeholder="Java solution"></textarea>
+            <textarea id="cpp" placeholder="C++ solution"></textarea>
+            
+            <button type="submit">Add Question</button>
+        </form>
+        
+        <div id="questions-list"></div>
+    </div>
+    
+    <script src="admin.js"></script>
+</body>
+</html>
